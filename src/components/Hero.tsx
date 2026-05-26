@@ -1,14 +1,16 @@
 import { motion } from 'framer-motion';
 import {
   FileText,
-  Code2,
-  User,
-  Mail,
-  LogIn,
-  ShoppingCart,
-  Star,
+  Mic,
   ShieldCheck,
+  BarChart3,
   Zap,
+  Mail,
+  User,
+  Code2,
+  MapPin,
+  Clock3,
+  Star,
 } from 'lucide-react';
 
 const Hero = () => {
@@ -16,31 +18,64 @@ const Hero = () => {
     <motion.section
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      className="relative overflow-hidden min-h-screen pt-24 px-4 sm:px-6 lg:px-8 flex items-center justify-center bg-gradient-to-b from-slate-900 via-slate-950 to-black"
+      className="relative overflow-hidden min-h-screen bg-[#fff5f7] pt-24 px-4 sm:px-6 lg:px-8 flex items-center justify-center"
     >
-      {/* Background Glow */}
-      <div className="absolute top-0 left-0 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-
-      <div className="absolute bottom-0 right-0 w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl animate-pulse"></div>
-
-      {/* Floating Particles */}
-      <div className="absolute top-20 left-20 w-3 h-3 bg-cyan-400 rounded-full animate-ping"></div>
-
-      <div className="absolute bottom-20 right-20 w-4 h-4 bg-blue-400 rounded-full animate-bounce"></div>
-
-      <div className="absolute top-1/2 left-1/3 w-2 h-2 bg-white rounded-full animate-pulse"></div>
-
-      {/* Grid Effect */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
-
-      <div className="relative max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center z-10">
-        {/* LEFT CONTENT */}
+      {/* ================= BACKGROUND ================= */}
+      <div className="absolute inset-0 overflow-hidden">
+        {/* Zomato Inspired Red Glow */}
         <motion.div
-          initial={{ x: -80, opacity: 0 }}
-          animate={{ x: 0, opacity: 1 }}
-          transition={{ duration: 0.8 }}
+          animate={{
+            scale: [1, 1.2, 1],
+            x: [0, 40, 0],
+            y: [0, -30, 0],
+          }}
+          transition={{
+            duration: 10,
+            repeat: Infinity,
+          }}
+          className="absolute -top-40 -left-32 w-[500px] h-[500px] bg-red-500/20 rounded-full blur-[120px]"
+        />
+
+        <motion.div
+          animate={{
+            scale: [1, 1.25, 1],
+            x: [0, -30, 0],
+            y: [0, 20, 0],
+          }}
+          transition={{
+            duration: 14,
+            repeat: Infinity,
+          }}
+          className="absolute bottom-[-200px] right-[-150px] w-[550px] h-[550px] bg-pink-400/20 rounded-full blur-[140px]"
+        />
+
+        {/* Food App Style Gradient */}
+        <div className="absolute inset-0 bg-gradient-to-br from-white via-rose-50 to-red-100"></div>
+
+        {/* Floating Shapes */}
+        <div className="absolute top-20 left-20 w-5 h-5 rounded-full bg-red-400 animate-ping"></div>
+
+        <div className="absolute bottom-24 right-24 w-4 h-4 rounded-full bg-pink-500 animate-bounce"></div>
+
+        <div className="absolute top-1/2 left-1/3 w-3 h-3 rounded-full bg-red-300 animate-pulse"></div>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+        {/* ================= LEFT CONTENT ================= */}
+        <motion.div
+          initial={{
+            x: -80,
+            opacity: 0,
+          }}
+          animate={{
+            x: 0,
+            opacity: 1,
+          }}
+          transition={{
+            duration: 1,
+          }}
         >
-          {/* Badge */}
+          {/* TOP BADGE */}
           <motion.div
             animate={{
               y: [0, -8, 0],
@@ -49,242 +84,245 @@ const Hero = () => {
               duration: 3,
               repeat: Infinity,
             }}
-            className="inline-flex items-center gap-3 bg-slate-800/60 border border-cyan-400/20 px-5 py-3 rounded-full mb-6 backdrop-blur-xl shadow-xl"
+            className="inline-flex items-center gap-3 bg-white shadow-xl border border-red-100 rounded-full px-6 py-3 mb-8"
           >
-            <ShoppingCart
-              className="text-cyan-400"
-              size={20}
+            <Zap
+              className="text-red-500"
+              size={22}
             />
 
-            <span className="text-cyan-300 font-semibold tracking-wide">
-              #1 Smart Electronics Store
+            <span className="text-red-500 font-bold tracking-wide">
+              Electricity Complaint Management System ⚡
             </span>
           </motion.div>
 
-          {/* Heading */}
+          {/* HEADING */}
           <motion.h1
-            initial={{ y: 30, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.3 }}
-            className="text-5xl sm:text-7xl font-extrabold text-white mb-4 leading-tight"
+            initial={{
+              opacity: 0,
+              y: 30,
+            }}
+            animate={{
+              opacity: 1,
+              y: 0,
+            }}
+            transition={{
+              delay: 0.2,
+            }}
+            className="text-5xl sm:text-7xl font-black leading-tight mb-6 text-gray-900"
           >
-            Electro-Mart:
-            <span className="block bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              Shop Smartly
+            Electricity
+            <span className="block text-red-500">
+              Complaint System
             </span>
           </motion.h1>
 
-          {/* Subtitle */}
+          {/* SUBTITLE */}
           <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.5 }}
-            className="text-2xl text-gray-400 mb-6"
+            initial={{
+              opacity: 0,
+            }}
+            animate={{
+              opacity: 1,
+            }}
+            transition={{
+              delay: 0.4,
+            }}
+            className="text-2xl font-semibold text-gray-700 mb-6"
           >
-            The smartest way to shop for electronics
+            Fast • Smart • AI Powered ⚡
           </motion.p>
 
-          {/* Description */}
+          {/* DESCRIPTION */}
           <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.7 }}
-            className="text-gray-300 mb-8 leading-relaxed text-lg"
+            initial={{
+              opacity: 0,
+            }}
+            animate={{
+              opacity: 1,
+            }}
+            transition={{
+              delay: 0.6,
+            }}
+            className="text-gray-600 text-lg leading-relaxed mb-10 max-w-2xl"
           >
-            At Electro-Mart, we bring you the latest and
-            greatest in electronics with a futuristic
-            shopping experience. Explore premium gadgets,
-            gaming accessories, laptops, smart devices and
-            much more with ultra-fast delivery and trusted
-            support.
+            Experience the next generation Electricity
+            Complaint Management System built using MERN
+            Stack. Register complaints instantly, track
+            electricity issues in real-time, use AI voice
+            assistant support, and enjoy secure smart
+            management through a beautiful digital platform.
           </motion.p>
 
-          {/* Buttons */}
-          <div className="flex flex-wrap gap-4 mb-10">
-            {/* Contact */}
+          {/* BUTTONS */}
+          <div className="flex flex-wrap gap-5 mb-12">
+            {/* PRIMARY BUTTON */}
             <motion.a
               href="#contact"
               whileHover={{
                 scale: 1.08,
-                boxShadow:
-                  '0px 0px 30px rgba(34,211,238,0.6)',
+                y: -5,
               }}
-              whileTap={{ scale: 0.95 }}
-              className="group relative overflow-hidden flex items-center gap-2 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-600 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl"
+              whileTap={{
+                scale: 0.95,
+              }}
+              className="group relative overflow-hidden bg-red-500 text-white px-8 py-4 rounded-2xl font-bold shadow-[0_15px_40px_rgba(239,68,68,0.4)]"
             >
-              <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition"></div>
+              <div className="absolute inset-0 bg-white/20 opacity-0 group-hover:opacity-100 transition"></div>
 
-              <LogIn
-                size={20}
-                className="group-hover:translate-x-1 transition"
-              />
-
-              Contact Us
+              <div className="relative flex items-center gap-3">
+                <Mail size={22} />
+                Register Complaint
+              </div>
             </motion.a>
 
-            {/* Browse */}
+            {/* SECONDARY BUTTON */}
             <motion.a
               href="#projects"
               whileHover={{
                 scale: 1.08,
-                borderColor: '#22d3ee',
-                boxShadow:
-                  '0px 0px 25px rgba(34,211,238,0.3)',
+                y: -5,
               }}
-              whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-2 border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 px-8 py-4 rounded-2xl font-semibold backdrop-blur-sm"
+              whileTap={{
+                scale: 0.95,
+              }}
+              className="group flex items-center gap-3 bg-white border border-red-200 text-red-500 px-8 py-4 rounded-2xl font-bold shadow-lg"
             >
-              <FileText size={20} />
-              Browse Products
+              <FileText size={22} />
+              Explore Features
             </motion.a>
           </div>
 
-          {/* Features */}
-          <div className="grid grid-cols-2 gap-4 mb-10">
+          {/* QUICK INFO */}
+          <div className="flex flex-wrap gap-4 mb-12">
             {[
               {
-                icon: ShieldCheck,
-                title: 'Trusted Products',
+                icon: Clock3,
+                title: '24/7 Tracking',
               },
               {
-                icon: Zap,
-                title: 'Fast Delivery',
+                icon: ShieldCheck,
+                title: 'Secure Access',
               },
               {
                 icon: Star,
-                title: 'Top Quality',
+                title: 'AI Assistant',
               },
               {
-                icon: ShoppingCart,
-                title: 'Easy Shopping',
+                icon: MapPin,
+                title: 'Realtime Updates',
               },
             ].map((item, index) => (
               <motion.div
                 key={index}
                 whileHover={{
-                  y: -6,
-                  scale: 1.03,
+                  y: -8,
+                  scale: 1.05,
                 }}
-                className="flex items-center gap-3 bg-slate-800/40 border border-slate-700 rounded-2xl p-4 backdrop-blur-xl shadow-lg"
+                className="flex items-center gap-3 bg-white border border-red-100 rounded-2xl px-5 py-4 shadow-lg"
               >
-                <item.icon
-                  className="text-cyan-400"
-                  size={24}
-                />
+                <div className="w-12 h-12 rounded-xl bg-red-100 flex items-center justify-center">
+                  <item.icon
+                    className="text-red-500"
+                    size={22}
+                  />
+                </div>
 
-                <span className="text-gray-200 font-medium">
+                <span className="font-semibold text-gray-700">
                   {item.title}
                 </span>
               </motion.div>
             ))}
           </div>
 
-          {/* Social Icons */}
+          {/* SOCIAL ICONS */}
           <div className="flex gap-5">
             {[Code2, User, Mail].map((Icon, index) => (
               <motion.a
                 key={index}
                 href="#"
                 whileHover={{
-                  y: -8,
                   scale: 1.15,
-                  rotate: 5,
-                  boxShadow:
-                    '0px 0px 25px rgba(34,211,238,0.4)',
+                  rotate: 8,
+                  y: -6,
                 }}
-                className="p-4 bg-slate-800/70 border border-slate-700 rounded-2xl text-gray-300 hover:text-cyan-400 hover:border-cyan-400 transition-all duration-300 shadow-lg"
+                className="group w-16 h-16 rounded-2xl bg-white border border-red-100 shadow-lg flex items-center justify-center"
               >
-                <Icon size={26} />
+                <Icon
+                  size={28}
+                  className="text-red-500 group-hover:scale-110 transition"
+                />
               </motion.a>
             ))}
           </div>
         </motion.div>
 
-        {/* RIGHT SIDE */}
+        {/* ================= RIGHT SIDE ================= */}
         <motion.div
-          initial={{ x: 80, opacity: 0 }}
-          animate={{ x: 0, opacity: 1 }}
-          transition={{ duration: 0.8 }}
-          className="relative flex items-center justify-center"
+          initial={{
+            x: 80,
+            opacity: 0,
+          }}
+          animate={{
+            x: 0,
+            opacity: 1,
+          }}
+          transition={{
+            duration: 1,
+          }}
+          className="relative flex justify-center"
         >
-          {/* Glow */}
-          <motion.div
-            animate={{
-              scale: [1, 1.1, 1],
-              rotate: [0, 5, 0],
-            }}
-            transition={{
-              duration: 6,
-              repeat: Infinity,
-            }}
-            className="absolute inset-0 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full blur-3xl opacity-30"
-          ></motion.div>
-
-
-          {/* Main Hero Card */}
+          {/* MAIN CARD */}
           <motion.div
             whileHover={{
-              scale: 1.03,
-              rotateY: 5,
+              y: -10,
+              scale: 1.02,
             }}
-            className="relative bg-slate-800/40 border border-slate-700 rounded-3xl p-5 backdrop-blur-xl shadow-2xl overflow-hidden"
+            className="relative bg-white rounded-[40px] shadow-[0_30px_80px_rgba(239,68,68,0.2)] overflow-hidden border border-red-100 p-5"
           >
-            {/* Border Glow */}
-            <div className="absolute inset-0 rounded-3xl border border-cyan-400/20"></div>
-
-            {/* Floating Circles */}
-            <div className="absolute -top-10 -right-10 w-40 h-40 bg-cyan-500/20 rounded-full blur-3xl"></div>
-
-            <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl"></div>
-
-            {/* PRODUCT IMAGE */}
+            {/* IMAGE SECTION */}
             <motion.div
               animate={{
-                y: [0, -12, 0],
+                y: [0, -10, 0],
               }}
               transition={{
-                duration: 4,
+                duration: 5,
                 repeat: Infinity,
               }}
-              className="relative overflow-hidden rounded-3xl group"
+              className="relative overflow-hidden rounded-[35px]"
             >
-              {/* Animated Glow */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/30 via-blue-500/30 to-cyan-400/30 blur-3xl scale-110 animate-pulse"></div>
-
-              {/* Image */}
+              {/* IMAGE */}
               <motion.img
-                src="https://plus.unsplash.com/premium_photo-1728619312315-eb5c96dc8c70?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                alt="electronics"
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+                alt="ECMS"
                 whileHover={{
                   scale: 1.08,
-                  rotate: 2,
                 }}
                 transition={{
-                  duration: 0.5,
+                  duration: 0.6,
                 }}
-                className="relative z-10 w-full h-[420px] object-cover rounded-3xl shadow-[0_0_50px_rgba(34,211,238,0.35)]"
+                className="w-full h-[520px] object-cover rounded-[35px]"
               />
 
-              {/* Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-3xl z-20"></div>
+              {/* OVERLAY */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-              {/* Floating Badge */}
+              {/* TOP BADGE */}
               <motion.div
                 animate={{
                   x: [0, 8, 0],
-                  y: [0, -5, 0],
                 }}
                 transition={{
                   duration: 3,
                   repeat: Infinity,
                 }}
-                className="absolute top-5 right-5 z-30 bg-gradient-to-r from-cyan-400 to-blue-500 text-black px-5 py-2 rounded-full font-bold shadow-2xl"
+                className="absolute top-5 right-5 bg-red-500 text-white px-5 py-2 rounded-full font-bold shadow-xl"
               >
-                50% OFF
+                AI Powered ⚡
               </motion.div>
 
-              {/* Bottom Content */}
-              <div className="absolute bottom-6 left-6 z-30">
+              {/* BOTTOM CONTENT */}
+              <div className="absolute bottom-6 left-6">
                 <motion.h2
                   animate={{
                     opacity: [0.7, 1, 0.7],
@@ -293,56 +331,102 @@ const Hero = () => {
                     duration: 2,
                     repeat: Infinity,
                   }}
-                  className="text-white text-4xl font-black tracking-wide"
+                  className="text-5xl font-black text-white mb-2"
                 >
-                  E-MART
+                  ECMS
                 </motion.h2>
 
-                <p className="text-cyan-300 text-lg font-medium">
-                  AI and the Future Way of Shopping
+                <p className="text-red-200 text-lg font-semibold">
+                  Smart Complaint • Smart Future
                 </p>
               </div>
-
-              {/* Floating Particles */}
-              <div className="absolute top-10 left-10 w-3 h-3 bg-cyan-400 rounded-full animate-ping z-20"></div>
-
-              <div className="absolute bottom-16 right-12 w-2 h-2 bg-blue-400 rounded-full animate-bounce z-20"></div>
             </motion.div>
 
-            {/* Stats */}
+            {/* FEATURE STATS */}
             <div className="grid grid-cols-3 gap-4 mt-6">
               {[
                 {
-                  value: '10K+',
-                  label: 'Products',
-                },
-                {
                   value: '24/7',
-                  label: 'Support',
+                  label: 'Tracking',
                 },
                 {
-                  value: '5★',
-                  label: 'Reviews',
+                  value: 'AI',
+                  label: 'Voice Bot',
+                },
+                {
+                  value: '100%',
+                  label: 'Secure',
                 },
               ].map((item, index) => (
                 <motion.div
                   key={index}
                   whileHover={{
+                    y: -6,
                     scale: 1.05,
-                    y: -4,
                   }}
-                  className="bg-slate-900/60 border border-slate-700 rounded-2xl p-4 text-center"
+                  className="bg-red-50 rounded-2xl p-5 text-center border border-red-100"
                 >
-                  <h4 className="text-cyan-400 text-2xl font-black">
+                  <h3 className="text-3xl font-black text-red-500 mb-2">
                     {item.value}
-                  </h4>
+                  </h3>
 
-                  <p className="text-gray-400 text-sm">
+                  <p className="text-gray-600 text-sm font-medium">
                     {item.label}
                   </p>
                 </motion.div>
               ))}
             </div>
+
+            {/* FLOATING MINI CARDS */}
+            <motion.div
+              animate={{
+                y: [0, -8, 0],
+              }}
+              transition={{
+                duration: 4,
+                repeat: Infinity,
+              }}
+              className="absolute -left-10 top-20 bg-white rounded-2xl shadow-2xl border border-red-100 px-5 py-4"
+            >
+              <div className="flex items-center gap-3">
+                <Mic className="text-red-500" />
+
+                <div>
+                  <h4 className="font-bold text-gray-800">
+                    Voice AI
+                  </h4>
+
+                  <p className="text-sm text-gray-500">
+                    Smart Assistant
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div
+              animate={{
+                y: [0, 8, 0],
+              }}
+              transition={{
+                duration: 5,
+                repeat: Infinity,
+              }}
+              className="absolute -right-10 bottom-24 bg-white rounded-2xl shadow-2xl border border-red-100 px-5 py-4"
+            >
+              <div className="flex items-center gap-3">
+                <BarChart3 className="text-red-500" />
+
+                <div>
+                  <h4 className="font-bold text-gray-800">
+                    Analytics
+                  </h4>
+
+                  <p className="text-sm text-gray-500">
+                    Admin Dashboard
+                  </p>
+                </div>
+              </div>
+            </motion.div>
           </motion.div>
         </motion.div>
       </div>

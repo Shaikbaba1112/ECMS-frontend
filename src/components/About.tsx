@@ -1,69 +1,77 @@
 import { motion } from 'framer-motion';
-import { Code2, Brain, Users, Zap } from 'lucide-react';
+import {
+  Database,
+  Mic,
+  ShieldCheck,
+  BarChart3,
+} from 'lucide-react';
 
 const About = () => {
   const skills = [
     {
-      icon: Code2,
-      title: 'Electronics',
-      desc: 'Expertise in designing and developing electronic devices and systems.',
+      icon: Database,
+      title: 'Complaint Management',
+      desc: 'Register, manage, and track electricity complaints in real-time through a smart digital platform.',
       image:
-        'https://images.unsplash.com/photo-1550029402-8ea9bfe19f04?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI2fHx8ZW58MHx8fHx8',
+        'https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop',
     },
 
     {
-      icon: Brain,
-      title: 'AI Smart Products',
-      desc: 'Specialized in integrating AI/ML solutions into smart applications and modern AI systems.',
+      icon: Mic,
+      title: 'Voice Assistant',
+      desc: 'Users can register complaints using speech recognition and receive smart voice responses instantly.',
       image:
-        'https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1581092335397-9583eb92d232?q=80&w=1200&auto=format&fit=crop',
     },
 
     {
-      icon: Users,
-      title: 'Fashion & Clothes',
-      desc: 'Experience in designing premium fashion products and lifestyle accessories.',
+      icon: ShieldCheck,
+      title: 'Secure Authentication',
+      desc: 'Advanced JWT authentication and encrypted passwords provide strong security and protected access.',
       image:
-        'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1200&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop',
     },
 
     {
-      icon: Zap,
-      title: 'Energy Products',
-      desc: 'Expertise in modern energy-efficient and eco-friendly technology products.',
+      icon: BarChart3,
+      title: 'Admin Analytics',
+      desc: 'Admins can monitor complaints, update statuses, assign priorities, and analyze reports efficiently.',
       image:
-        'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop',
     },
   ];
 
   const stats = [
     {
-      label: 'Months Experience',
-      value: '6+',
+      label: 'MERN Modules',
+      value: '5+',
     },
 
     {
-      label: 'Products Sold',
-      value: '80k+',
+      label: 'REST APIs',
+      value: '20+',
     },
 
     {
-      label: 'Customer Rating',
-      value: '5 Star',
+      label: 'Voice Features',
+      value: 'AI',
     },
 
     {
-      label: 'Daily Active Users',
-      value: '10k+',
+      label: 'Realtime Tracking',
+      value: '24/7',
     },
   ];
 
   const technologies = [
-    'Electronics',
-    'AI Gadgets',
-    'Smart Home',
-    'Audio Devices',
-    'Accessories',
+    'MongoDB',
+    'Express.js',
+    'React.js',
+    'Node.js',
+    'JWT',
+    'Voice AI',
+    'REST APIs',
+    'Cloud Ready',
   ];
 
   return (
@@ -72,32 +80,128 @@ const About = () => {
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       viewport={{ once: true }}
-      className="relative overflow-hidden py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-950 via-slate-900 to-black"
+      className="relative overflow-hidden py-28 px-4 sm:px-6 lg:px-8 bg-black"
     >
-      {/* Animated Background */}
-      <div className="absolute top-0 left-0 w-[450px] h-[450px] bg-cyan-500/20 rounded-full blur-3xl animate-pulse"></div>
+      {/* AMAZING MULTI COLOR BACKGROUND */}
 
-      <div className="absolute bottom-0 right-0 w-[450px] h-[450px] bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
+      {/* RED GLOW */}
+      <motion.div
+        animate={{
+          scale: [1, 1.3, 1],
+          x: [0, 50, 0],
+          y: [0, -30, 0],
+        }}
+        transition={{
+          duration: 12,
+          repeat: Infinity,
+        }}
+        className="absolute top-[-150px] left-[-120px] w-[450px] h-[450px] bg-red-500/30 rounded-full blur-[130px]"
+      />
 
-      {/* Grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:45px_45px]"></div>
+      {/* YELLOW GLOW */}
+      <motion.div
+        animate={{
+          scale: [1, 1.2, 1],
+          rotate: [0, 180, 0],
+        }}
+        transition={{
+          duration: 15,
+          repeat: Infinity,
+        }}
+        className="absolute top-[30%] right-[-100px] w-[400px] h-[400px] bg-yellow-400/20 rounded-full blur-[120px]"
+      />
+
+      {/* GREEN GLOW */}
+      <motion.div
+        animate={{
+          scale: [1, 1.4, 1],
+          y: [0, 60, 0],
+        }}
+        transition={{
+          duration: 18,
+          repeat: Infinity,
+        }}
+        className="absolute bottom-[-180px] left-[20%] w-[500px] h-[500px] bg-green-500/20 rounded-full blur-[140px]"
+      />
+
+      {/* BLUE GLOW */}
+      <motion.div
+        animate={{
+          scale: [1, 1.25, 1],
+          x: [0, -40, 0],
+        }}
+        transition={{
+          duration: 14,
+          repeat: Infinity,
+        }}
+        className="absolute bottom-[-180px] right-[-120px] w-[500px] h-[500px] bg-blue-500/30 rounded-full blur-[150px]"
+      />
+
+      {/* GRID */}
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:45px_45px]"></div>
+
+      {/* FLOATING LIGHTS */}
+      <motion.div
+        animate={{
+          y: [0, -25, 0],
+          opacity: [0.3, 1, 0.3],
+        }}
+        transition={{
+          duration: 4,
+          repeat: Infinity,
+        }}
+        className="absolute top-32 left-24 w-5 h-5 bg-red-400 rounded-full blur-sm"
+      />
+
+      <motion.div
+        animate={{
+          y: [0, 20, 0],
+          opacity: [0.4, 1, 0.4],
+        }}
+        transition={{
+          duration: 5,
+          repeat: Infinity,
+        }}
+        className="absolute top-60 right-40 w-6 h-6 bg-yellow-400 rounded-full blur-sm"
+      />
+
+      <motion.div
+        animate={{
+          y: [0, -20, 0],
+        }}
+        transition={{
+          duration: 6,
+          repeat: Infinity,
+        }}
+        className="absolute bottom-40 left-1/3 w-4 h-4 bg-green-400 rounded-full blur-sm"
+      />
+
+      <motion.div
+        animate={{
+          y: [0, 25, 0],
+        }}
+        transition={{
+          duration: 5,
+          repeat: Infinity,
+        }}
+        className="absolute bottom-28 right-20 w-5 h-5 bg-blue-400 rounded-full blur-sm"
+      />
 
       <div className="relative max-w-7xl mx-auto z-10">
-        {/* Heading */}
+        {/* HEADING */}
         <motion.div
           initial={{
             opacity: 0,
-            y: 40,
+            y: 60,
           }}
           whileInView={{
             opacity: 1,
             y: 0,
           }}
           transition={{
-            duration: 0.8,
+            duration: 1,
           }}
-          viewport={{ once: true }}
-          className="text-center mb-20"
+          className="text-center mb-24"
         >
           <motion.h2
             animate={{
@@ -111,28 +215,32 @@ const About = () => {
               duration: 8,
               repeat: Infinity,
             }}
-            className="text-5xl md:text-7xl font-extrabold bg-gradient-to-r from-cyan-400 via-blue-400 to-cyan-400 bg-[length:200%_200%] bg-clip-text text-transparent mb-6"
+            className="text-6xl md:text-8xl font-black bg-gradient-to-r from-red-500 via-green-400 to-blue-500 bg-[length:400%_400%] bg-clip-text text-transparent mb-8"
           >
-            About E-MART
+            ECMS
           </motion.h2>
 
-          <p className="text-gray-400 text-lg max-w-3xl mx-auto">
-            Premium futuristic electronics marketplace with
-            cutting-edge smart devices, AI products and modern
-            lifestyle technology.
+          <p className="text-gray-300 text-xl leading-relaxed max-w-4xl mx-auto">
+            A futuristic Electricity Complaint Management System
+            powered by MERN Stack, Voice AI, Secure Authentication,
+            Real-Time Tracking, and Smart Analytics Dashboard.
           </p>
 
           <motion.div
-            initial={{ width: 0 }}
-            whileInView={{ width: '160px' }}
-            transition={{ duration: 1 }}
-            className="h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full mt-8"
-          ></motion.div>
+            animate={{
+              width: ['0%', '100%', '0%'],
+            }}
+            transition={{
+              duration: 6,
+              repeat: Infinity,
+            }}
+            className="h-[6px] max-w-sm mx-auto rounded-full bg-gradient-to-r from-red-500 via-green-400 to-blue-500 mt-10"
+          />
         </motion.div>
 
-        {/* Main Content */}
-        <div className="grid md:grid-cols-2 gap-14 mb-20">
-          {/* Left Side */}
+        {/* MAIN SECTION */}
+        <div className="grid lg:grid-cols-2 gap-16 mb-24">
+          {/* LEFT SIDE */}
           <motion.div
             initial={{
               x: -80,
@@ -143,80 +251,106 @@ const About = () => {
               opacity: 1,
             }}
             transition={{
-              duration: 0.8,
+              duration: 1,
             }}
-            viewport={{ once: true }}
-            whileHover={{
-              y: -5,
-            }}
-            className="relative overflow-hidden rounded-[32px] border border-slate-700 bg-slate-900/60 backdrop-blur-xl p-8 shadow-2xl"
+            className="relative"
           >
-            {/* Glow */}
-            <div className="absolute -top-16 -left-16 w-48 h-48 bg-cyan-500/20 blur-3xl rounded-full"></div>
-
-            {/* Image */}
             <motion.div
               whileHover={{
-                scale: 1.03,
+                y: -10,
+                scale: 1.01,
               }}
-              className="overflow-hidden rounded-3xl mb-8"
+              className="relative overflow-hidden rounded-[40px] border border-white/10 bg-white/5 backdrop-blur-3xl shadow-[0_0_80px_rgba(255,0,0,0.2)]"
             >
-              <motion.img
-                whileHover={{
-                  scale: 1.1,
+              {/* Animated Border */}
+              <motion.div
+                animate={{
+                  opacity: [0.3, 1, 0.3],
                 }}
                 transition={{
-                  duration: 0.7,
+                  duration: 4,
+                  repeat: Infinity,
                 }}
-                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop"
-                alt="about"
-                className="w-full h-[320px] object-cover rounded-3xl"
+                className="absolute inset-0 rounded-[40px] border-2 border-transparent bg-gradient-to-r from-red-500 via-green-400 to-blue-500 opacity-40"
               />
-            </motion.div>
 
-            <div className="relative z-10">
-              <p className="text-gray-300 leading-relaxed text-lg mb-6">
-                E-MART is a futuristic online electronics platform
-                offering premium gadgets, AI-powered smart products,
-                modern accessories and innovative digital solutions.
-              </p>
+              {/* IMAGE */}
+              <div className="relative overflow-hidden">
+                <motion.img
+                  whileHover={{
+                    scale: 1.1,
+                  }}
+                  transition={{
+                    duration: 0.8,
+                  }}
+                  src="https://images.unsplash.com/photo-1413882353314-73389f63b6fd?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZWxlY3RyaWNpdHl8ZW58MHx8MHx8fDA%3D"
+                  alt="ECMS"
+                  className="w-full h-[400px] object-cover"
+                />
 
-              <p className="text-gray-300 leading-relaxed text-lg mb-8">
-                We focus on high-quality customer experience,
-                futuristic designs and advanced technologies to
-                deliver the best shopping journey for every customer.
-              </p>
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
 
-              {/* Tags */}
-              <div className="flex flex-wrap gap-4">
-                {technologies.map((tech, index) => (
-                  <motion.span
-                    key={tech}
-                    initial={{
-                      scale: 0,
-                    }}
-                    whileInView={{
-                      scale: 1,
-                    }}
-                    transition={{
-                      delay: index * 0.1,
-                    }}
-                    whileHover={{
-                      scale: 1.1,
-                      y: -4,
-                      boxShadow:
-                        '0px 0px 20px rgba(34,211,238,0.3)',
-                    }}
-                    className="px-5 py-3 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-sm font-semibold cursor-pointer backdrop-blur-lg"
-                  >
-                    {tech}
-                  </motion.span>
-                ))}
+                {/* GLASS CARD */}
+                <motion.div
+                  animate={{
+                    y: [0, -12, 0],
+                  }}
+                  transition={{
+                    duration: 4,
+                    repeat: Infinity,
+                  }}
+                  className="absolute bottom-6 left-6 right-6 bg-white/10 border border-white/20 backdrop-blur-2xl rounded-3xl p-6"
+                >
+                  <h3 className="text-3xl font-black bg-gradient-to-r from-red-400 via-green-400 to-blue-400 bg-clip-text text-transparent mb-3">
+                    Smart Electricity Platform ⚡
+                  </h3>
+
+                  <p className="text-gray-200 leading-relaxed">
+                    Real-time complaint tracking, AI voice support,
+                    analytics dashboard, and secure authentication.
+                  </p>
+                </motion.div>
               </div>
-            </div>
+
+              {/* CONTENT */}
+              <div className="p-8">
+                <p className="text-gray-300 text-lg leading-relaxed mb-8">
+                  ECMS transforms traditional electricity complaint
+                  systems into a modern digital experience with AI,
+                  automation, security, and real-time management.
+                </p>
+
+                {/* TECH TAGS */}
+                <div className="flex flex-wrap gap-4">
+                  {technologies.map((tech, index) => (
+                    <motion.span
+                      key={tech}
+                      initial={{
+                        scale: 0,
+                        opacity: 0,
+                      }}
+                      whileInView={{
+                        scale: 1,
+                        opacity: 1,
+                      }}
+                      transition={{
+                        delay: index * 0.08,
+                      }}
+                      whileHover={{
+                        scale: 1.12,
+                        y: -5,
+                      }}
+                      className="px-5 py-3 rounded-full bg-gradient-to-r from-red-500/20 via-green-400/20 to-blue-500/20 border border-white/10 text-white font-semibold shadow-2xl cursor-pointer"
+                    >
+                      {tech}
+                    </motion.span>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
           </motion.div>
 
-          {/* Stats */}
+          {/* STATS */}
           <motion.div
             initial={{
               x: 80,
@@ -227,66 +361,73 @@ const About = () => {
               opacity: 1,
             }}
             transition={{
-              duration: 0.8,
+              duration: 1,
             }}
-            viewport={{ once: true }}
-            className="grid grid-cols-2 gap-6"
+            className="grid grid-cols-2 gap-8"
           >
             {stats.map((stat, index) => (
               <motion.div
                 key={stat.label}
+                whileHover={{
+                  scale: 1.08,
+                  y: -12,
+                }}
                 initial={{
-                  y: 40,
                   opacity: 0,
+                  y: 40,
                 }}
                 whileInView={{
-                  y: 0,
                   opacity: 1,
+                  y: 0,
                 }}
                 transition={{
                   delay: index * 0.15,
                 }}
-                whileHover={{
-                  y: -10,
-                  scale: 1.05,
-                  boxShadow:
-                    '0px 0px 30px rgba(34,211,238,0.25)',
-                }}
-                className="relative overflow-hidden rounded-3xl border border-slate-700 bg-slate-900/50 backdrop-blur-xl p-8 text-center group"
+                className="relative overflow-hidden rounded-[35px] bg-white/5 border border-white/10 backdrop-blur-2xl p-8 flex flex-col justify-center items-center text-center shadow-[0_0_60px_rgba(255,255,255,0.08)]"
               >
-                {/* Glow */}
-                <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                {/* MULTI COLOR GLOW */}
+                <div className="absolute inset-0 bg-gradient-to-br from-red-500/10 via-green-400/10 to-blue-500/10"></div>
 
-                <div className="relative z-10">
-                  <motion.h1
-                    animate={{
-                      scale: [1, 1.08, 1],
-                    }}
-                    transition={{
-                      duration: 3,
-                      repeat: Infinity,
-                    }}
-                    className="text-5xl font-extrabold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent mb-4"
-                  >
-                    {stat.value}
-                  </motion.h1>
+                <motion.div
+                  animate={{
+                    rotate: [0, 360],
+                  }}
+                  transition={{
+                    duration: 18,
+                    repeat: Infinity,
+                    ease: 'linear',
+                  }}
+                  className="absolute w-44 h-44 rounded-full border border-yellow-400/20"
+                />
 
-                  <p className="text-gray-400 text-sm">
-                    {stat.label}
-                  </p>
-                </div>
+                <motion.h1
+                  animate={{
+                    scale: [1, 1.1, 1],
+                  }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                  }}
+                  className="text-6xl font-black bg-gradient-to-r from-red-500 via-green-400 to-blue-500 bg-clip-text text-transparent mb-4"
+                >
+                  {stat.value}
+                </motion.h1>
+
+                <p className="text-gray-300 text-sm uppercase tracking-widest">
+                  {stat.label}
+                </p>
               </motion.div>
             ))}
           </motion.div>
         </div>
 
-        {/* Skills */}
+        {/* FEATURE CARDS */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skills.map((skill, index) => (
             <motion.div
               key={skill.title}
               initial={{
-                y: 50,
+                y: 60,
                 opacity: 0,
               }}
               whileInView={{
@@ -295,54 +436,60 @@ const About = () => {
               }}
               transition={{
                 delay: index * 0.15,
-                duration: 0.7,
+                duration: 0.8,
               }}
-              viewport={{ once: true }}
               whileHover={{
-                y: -12,
-                scale: 1.03,
+                y: -15,
+                scale: 1.04,
               }}
-              className="group relative overflow-hidden rounded-[30px] border border-slate-700 bg-slate-900/60 backdrop-blur-xl shadow-2xl"
+              className="group relative overflow-hidden rounded-[35px] bg-white/5 border border-white/10 backdrop-blur-2xl"
             >
-              {/* Image */}
+              {/* WOW MULTICOLOR GLOW */}
+              <div className="absolute inset-0 bg-gradient-to-br from-red-500/20 via-green-400/20 to-blue-500/20 opacity-0 group-hover:opacity-100 transition duration-700"></div>
+
+              {/* IMAGE */}
               <div className="relative overflow-hidden">
                 <motion.img
                   whileHover={{
-                    scale: 1.12,
+                    scale: 1.15,
                   }}
                   transition={{
-                    duration: 0.7,
+                    duration: 0.8,
                   }}
                   src={skill.image}
                   alt={skill.title}
-                  className="w-full h-56 object-cover"
+                  className="w-full h-60 object-cover"
                 />
 
-                <div className="absolute inset-0 bg-black/40"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
 
-                {/* Floating Icon */}
+                {/* ICON */}
                 <motion.div
-                  whileHover={{
-                    rotate: 12,
-                    scale: 1.15,
+                  animate={{
+                    y: [0, -8, 0],
+                    rotate: [0, 8, -8, 0],
                   }}
-                  className="absolute bottom-5 left-5 w-16 h-16 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20 flex items-center justify-center"
+                  transition={{
+                    duration: 5,
+                    repeat: Infinity,
+                  }}
+                  className="absolute bottom-5 left-5 w-16 h-16 rounded-2xl bg-gradient-to-r from-red-500 via-green-400 to-blue-500 flex items-center justify-center shadow-[0_0_40px_rgba(255,255,255,0.3)]"
                 >
-                  <skill.icon className="w-8 h-8 text-cyan-400" />
+                  <skill.icon className="w-8 h-8 text-white" />
                 </motion.div>
               </div>
 
-              {/* Content */}
-              <div className="relative p-6 z-10">
-                <h3 className="text-2xl font-bold text-white mb-4">
+              {/* CONTENT */}
+              <div className="relative p-7">
+                <h3 className="text-2xl font-black bg-gradient-to-r from-red-400 via-green-400 to-blue-400 bg-clip-text text-transparent mb-4">
                   {skill.title}
                 </h3>
 
-                <p className="text-gray-400 leading-relaxed text-sm">
+                <p className="text-gray-300 leading-relaxed text-sm">
                   {skill.desc}
                 </p>
 
-                {/* Bottom Glow */}
+                {/* ANIMATED LINE */}
                 <motion.div
                   initial={{
                     width: 0,
@@ -350,12 +497,9 @@ const About = () => {
                   whileHover={{
                     width: '100%',
                   }}
-                  className="h-1 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full mt-6"
+                  className="h-[5px] rounded-full bg-gradient-to-r from-red-500 via-green-400 to-blue-500 mt-7"
                 ></motion.div>
               </div>
-
-              {/* Hover Glow */}
-              <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition duration-500"></div>
             </motion.div>
           ))}
         </div>

@@ -23,8 +23,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'e-mart@gmail.com',
-      href: 'mailto:e-mart@gmail.com',
+      value: 'ecms@gmail.com',
+      href: 'mailto:ecms@gmail.com',
     },
 
     {
@@ -37,7 +37,7 @@ const Contact = () => {
     {
       icon: User,
       label: 'LinkedIn',
-      value: 'linkedin.com/in/e-mart',
+      value: 'linkedin.com/in/ecms',
       href: 'https://linkedin.com',
     },
 

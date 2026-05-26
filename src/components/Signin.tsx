@@ -1,11 +1,11 @@
 import { motion } from 'framer-motion';
 import {
-  ShoppingBag,
-  ShieldCheck,
+  ShieldAlert,
+  BellRing,
   Sparkles,
   Cpu,
   Zap,
-  Star,
+  FileWarning,
 } from 'lucide-react';
 
 const SignIn = () => {
@@ -70,42 +70,42 @@ const SignIn = () => {
             <Sparkles className="text-cyan-400 w-5 h-5" />
 
             <span className="text-cyan-300 font-semibold tracking-wide">
-              FUTURE OF ONLINE SHOPPING
+              SMART ELECTRICITY COMPLAINT SYSTEM
             </span>
           </motion.div>
 
           {/* Heading */}
           <h1 className="text-5xl sm:text-7xl font-extrabold text-white leading-tight mb-6">
-            Explore The
+            Transforming
             <span className="block bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              Smart Marketplace
+              Electricity Complaint Management
             </span>
           </h1>
 
           <p className="text-gray-300 text-lg leading-relaxed mb-10 max-w-xl">
-            Experience futuristic shopping with premium gadgets,
-            AI-powered products, smart electronics, and modern
-            technology built for the next generation.
+            ECMS helps users quickly register electricity complaints,
+            track complaint status in real time, receive smart alerts,
+            and improve communication between consumers and electricity departments.
           </p>
 
           {/* Feature Cards */}
           <div className="grid grid-cols-2 gap-5 mb-10">
             {[
               {
-                title: 'AI Gadgets',
+                title: 'Complaint Tracking',
+                icon: FileWarning,
+              },
+              {
+                title: 'Secure System',
+                icon: ShieldAlert,
+              },
+              {
+                title: 'Instant Alerts',
+                icon: BellRing,
+              },
+              {
+                title: 'Smart Automation',
                 icon: Cpu,
-              },
-              {
-                title: 'Safe Payments',
-                icon: ShieldCheck,
-              },
-              {
-                title: 'Fast Delivery',
-                icon: Zap,
-              },
-              {
-                title: 'Premium Quality',
-                icon: Star,
               },
             ].map((item, index) => (
               <motion.div
@@ -161,8 +161,8 @@ const SignIn = () => {
                 duration: 5,
                 repeat: Infinity,
               }}
-              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1200&auto=format&fit=crop"
-              alt="Smart Shopping"
+              src="https://images.unsplash.com/photo-1543489816-c87b0f5f7dd4?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZWxlY3RyaWNpdHl8ZW58MHx8MHx8fDA%3D"
+              alt="ECMS"
               className="w-full h-[340px] object-cover rounded-[32px] border border-cyan-400/20 shadow-2xl"
             />
 
@@ -182,16 +182,16 @@ const SignIn = () => {
             >
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 rounded-2xl bg-gradient-to-r from-blue-500 to-cyan-500 flex items-center justify-center shadow-2xl">
-                  <ShoppingBag className="text-white w-8 h-8" />
+                  <Zap className="text-white w-8 h-8" />
                 </div>
 
                 <div>
                   <h3 className="text-white font-bold text-2xl">
-                    Smart Electronics
+                    Smart Complaint Handling
                   </h3>
 
                   <p className="text-cyan-300 text-sm">
-                    AI Devices • Gaming • Premium Tech
+                    Fast Resolution • Smart Alerts • Real-Time Updates
                   </p>
                 </div>
               </div>
@@ -226,8 +226,8 @@ const SignIn = () => {
             className="relative overflow-hidden rounded-[40px] border border-cyan-400/20 shadow-[0_0_80px_rgba(34,211,238,0.2)]"
           >
             <img
-              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
-              alt="Future Technology"
+              src="https://images.unsplash.com/photo-1529310399831-ed472b81d589?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZWxlY3RyaWNpdHl8ZW58MHx8MHx8fDA%3D"
+              alt="Electricity Complaint System"
               className="w-full h-[700px] object-cover"
             />
 
@@ -252,19 +252,20 @@ const SignIn = () => {
 
                 <div>
                   <h2 className="text-white text-3xl font-extrabold">
-                    Future Shopping
+                    ECMS Platform
                   </h2>
 
                   <p className="text-cyan-300">
-                    Innovation • Technology • Experience
+                    Complaints • Monitoring • Automation
                   </p>
                 </div>
               </div>
 
               <p className="text-gray-300 leading-relaxed">
-                Discover a futuristic world of electronics,
-                smart gadgets, gaming accessories, AI-powered
-                products, and premium technology experiences.
+                The Electricity Complaint Management System enables
+                users to register complaints instantly, monitor issue
+                status, and receive real-time updates for faster
+                electricity service support and efficient problem resolution.
               </p>
             </motion.div>
 
